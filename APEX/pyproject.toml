@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apex"
+version = "0.1.0"
+description = "Linux CLI recon pipeline combining subfinder, waymore, httpx, gowitness, katana, and jsluice."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+apex = "apex.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
